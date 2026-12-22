@@ -1,3 +1,5 @@
+<img src="./Priyansh Pathak_ Data Analytics Journey.png">
+
 # Hi 👋, I'm Priyansh Pathak
 
 ### Aspiring Data Analyst | MCA Student | Python & SQL Enthusiast
