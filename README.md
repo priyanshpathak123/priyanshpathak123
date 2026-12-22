@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi 👋, I'm Priyansh Pathak
 
-<!--
-**priyanshpathak123/priyanshpathak123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | MCA Student | Python & SQL Enthusiast
 
-Here are some ideas to get you started:
+🎓 Currently pursuing Master of Computer Applications (MCA).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Passionate about Data Analytics, Data Visualization and Problem Solving.
+
+🐍 Currently learning Python and SQL to build my Data Analytics skills.
+
+💡 Interested in transforming raw data into meaningful insights.
+
+## 🛠️ Skills & Technologies
+
+- **Programming:** Python
+- **Database:** SQL, PostgreSQL
+- **Data Analysis:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Power BI
+- **Tools:** Git, GitHub, Jupyter Notebook
+
+## 📚 Currently Learning
+
+- Python for Data Analysis
+- SQL Queries and Database Management
+- Excel for Data Analytics
+- Power BI and Data Visualization
+
+## 🚀 Projects
+
+- Coming Soon: Python Data Analysis Projects
+- Coming Soon: SQL Practice Projects
+- Coming Soon: Power BI Dashboard Projects
+
+## 🎯 Career Goal
+
+My goal is to become a skilled Data Analyst and use data-driven insights to solve real-world business problems.
+
+## 🤝 Connect With Me
+
+- GitHub: [Your GitHub Profile](https://github.com/your-username)
+- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/)
+
+---
+
+⭐ Thanks for visiting my profile!
